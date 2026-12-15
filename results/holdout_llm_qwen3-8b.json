@@ -1,0 +1,342 @@
+{
+ "summary": {
+  "files": 30,
+  "exact": 20,
+  "mean_cell_acc": 0.7085,
+  "mean_sec": 30.14
+ },
+ "files": {
+  "holdout_00_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 8,
+   "gold_rows": 8,
+   "sec": 64.99,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_01_yillik": {
+   "cell_acc": 0.06060606060606061,
+   "names_ok": false,
+   "exact": false,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 25.42,
+   "problems": [
+    "column name '2025' is not in header_row (found '')",
+    "column name '2026' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_02_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 72.67,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_03_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 25,
+   "gold_rows": 25,
+   "sec": 15.59,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_04_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 14,
+   "gold_rows": 14,
+   "sec": 16.36,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_05_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 8,
+   "gold_rows": 8,
+   "sec": 21.7,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_06_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 15.24,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_07_satis": {
+   "cell_acc": 0.03,
+   "names_ok": true,
+   "exact": false,
+   "rows": 21,
+   "gold_rows": 20,
+   "sec": 37.86,
+   "problems": [
+    "column 'Tarih': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Adet': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Tutar': 1 values did not parse, e.g. ['(TL)']",
+    "column 'İndirim': 1 values did not parse, e.g. ['(%)']"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_08_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 19,
+   "gold_rows": 19,
+   "sec": 18.14,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_09_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 15,
+   "gold_rows": 15,
+   "sec": 20.18,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_10_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 16,
+   "gold_rows": 16,
+   "sec": 20.74,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_11_personel": {
+   "cell_acc": 0.058823529411764705,
+   "names_ok": true,
+   "exact": false,
+   "rows": 18,
+   "gold_rows": 17,
+   "sec": 43.97,
+   "problems": [
+    "column 'İşe Giriş': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Brüt Maaş': 1 values did not parse, e.g. ['(TL)']"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_12_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 16,
+   "gold_rows": 16,
+   "sec": 22.48,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_13_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 23,
+   "gold_rows": 23,
+   "sec": 25.57,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_14_ogrenci": {
+   "cell_acc": 0.9090909090909091,
+   "names_ok": true,
+   "exact": false,
+   "rows": 10,
+   "gold_rows": 11,
+   "sec": 31.09,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_15_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 17,
+   "gold_rows": 17,
+   "sec": 20.81,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_16_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 7,
+   "gold_rows": 7,
+   "sec": 29.22,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_17_butce": {
+   "cell_acc": 0.020833333333333332,
+   "names_ok": true,
+   "exact": false,
+   "rows": 13,
+   "gold_rows": 12,
+   "sec": 44.16,
+   "problems": [
+    "column 'Planlanan': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Gerçekleşen': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Sapma': 1 values did not parse, e.g. ['(%)']"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_18_satis": {
+   "cell_acc": 0.05454545454545454,
+   "names_ok": true,
+   "exact": false,
+   "rows": 23,
+   "gold_rows": 22,
+   "sec": 46.48,
+   "problems": [
+    "column 'Tarih': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Adet': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Tutar': 1 values did not parse, e.g. ['(TL)']",
+    "column 'İndirim': 1 values did not parse, e.g. ['(%)']"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_19_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 7,
+   "gold_rows": 7,
+   "sec": 21.85,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_20_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 18,
+   "gold_rows": 18,
+   "sec": 20.53,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_21_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 17,
+   "gold_rows": 17,
+   "sec": 20.47,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_22_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 19,
+   "gold_rows": 19,
+   "sec": 17.25,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_23_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 14,
+   "gold_rows": 14,
+   "sec": 25.14,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_24_personel": {
+   "cell_acc": 0.05,
+   "names_ok": true,
+   "exact": false,
+   "rows": 11,
+   "gold_rows": 10,
+   "sec": 43.73,
+   "problems": [
+    "column 'İşe Giriş': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Brüt Maaş': 1 values did not parse, e.g. ['(TL)']"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_25_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 24,
+   "gold_rows": 24,
+   "sec": 19.27,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_26_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 10,
+   "gold_rows": 10,
+   "sec": 32.31,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_27_ogrenci": {
+   "cell_acc": 0.017857142857142856,
+   "names_ok": false,
+   "exact": false,
+   "rows": 15,
+   "gold_rows": 14,
+   "sec": 37.76,
+   "problems": [
+    "column 'Tarihi': 1 values did not parse, e.g. ['(gg.aa.yyyy)']"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_28_yillik": {
+   "cell_acc": 0.028985507246376812,
+   "names_ok": true,
+   "exact": false,
+   "rows": 24,
+   "gold_rows": 23,
+   "sec": 34.57,
+   "problems": [
+    "column '2025': 1 values did not parse, e.g. ['(TL)']",
+    "column '2026': 1 values did not parse, e.g. ['(TL)']"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_29_personel": {
+   "cell_acc": 0.025,
+   "names_ok": false,
+   "exact": false,
+   "rows": 21,
+   "gold_rows": 20,
+   "sec": 38.67,
+   "problems": [
+    "column 'İşe Giriş': 1 values did not parse, e.g. ['Giriş']",
+    "column 'Brüt': 1 values did not parse, e.g. ['Maaş']",
+    "column name 'Birim' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  }
+ }
+}

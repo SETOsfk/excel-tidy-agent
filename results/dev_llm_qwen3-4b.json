@@ -1,0 +1,255 @@
+{
+ "summary": {
+  "files": 20,
+  "exact": 9,
+  "mean_cell_acc": 0.5679,
+  "mean_sec": 17.81
+ },
+ "files": {
+  "dev_00_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 24,
+   "gold_rows": 24,
+   "sec": 20.05,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_01_personel": {
+   "cell_acc": 0.10869565217391304,
+   "names_ok": false,
+   "exact": false,
+   "rows": 24,
+   "gold_rows": 23,
+   "sec": 23.02,
+   "problems": [
+    "column 'Giriş': 1 values did not parse, e.g. ['Giriş']",
+    "column 'Maaş': 1 values did not parse, e.g. ['Maaş']",
+    "column name 'Birim' is not in header_row (found '')",
+    "column name 'Giriş' is not in header_row (found 'İşe')",
+    "column name 'Maaş' is not in header_row (found 'Brüt')"
+   ],
+   "llm_calls": 2
+  },
+  "dev_02_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 13,
+   "gold_rows": 13,
+   "sec": 10.28,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_03_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 16,
+   "gold_rows": 16,
+   "sec": 10.74,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_04_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 15,
+   "gold_rows": 15,
+   "sec": 11.26,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_05_satis": {
+   "cell_acc": 0.06666666666666667,
+   "names_ok": false,
+   "exact": false,
+   "rows": 13,
+   "gold_rows": 12,
+   "sec": 22.2,
+   "problems": [
+    "column 'Tarih': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Adet': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Tutar': 1 values did not parse, e.g. ['(TL)']",
+    "column '%': 1 values did not parse, e.g. ['(%)']",
+    "column name '%' is not in header_row (found 'İndirim')"
+   ],
+   "llm_calls": 2
+  },
+  "dev_06_butce": {
+   "cell_acc": 0.05357142857142857,
+   "names_ok": true,
+   "exact": false,
+   "rows": 15,
+   "gold_rows": 14,
+   "sec": 20.37,
+   "problems": [
+    "column 'Planlanan': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Gerçekleşen': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Sapma': 1 values did not parse, e.g. ['(%)']"
+   ],
+   "llm_calls": 2
+  },
+  "dev_07_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 21,
+   "gold_rows": 21,
+   "sec": 24.85,
+   "problems": [],
+   "llm_calls": 2
+  },
+  "dev_08_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 19,
+   "gold_rows": 19,
+   "sec": 13.7,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_09_yillik": {
+   "cell_acc": 0.041666666666666664,
+   "names_ok": false,
+   "exact": false,
+   "rows": 12,
+   "gold_rows": 8,
+   "sec": 16.85,
+   "problems": [
+    "column '2025': 1 values did not parse, e.g. ['Bilgiler']",
+    "column name 'Gider' is not in header_row (found 'ABC A.Ş. — Yıllara Göre Giderler')",
+    "column name '2025' is not in header_row (found '')",
+    "column name '2026' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "dev_10_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 14.81,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_11_personel": {
+   "cell_acc": 0.019230769230769232,
+   "names_ok": true,
+   "exact": false,
+   "rows": 14,
+   "gold_rows": 13,
+   "sec": 21.39,
+   "problems": [
+    "column 'İşe Giriş': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Brüt Maaş': 1 values did not parse, e.g. ['(TL)']"
+   ],
+   "llm_calls": 2
+  },
+  "dev_12_ogrenci": {
+   "cell_acc": 0.011363636363636364,
+   "names_ok": false,
+   "exact": false,
+   "rows": 25,
+   "gold_rows": 22,
+   "sec": 20.91,
+   "problems": [
+    "column 'Tarihi': 3 values did not parse, e.g. ['Sınav', 'Tarihi', '(gg.aa.yyyy)']",
+    "column 'Vize': 2 values did not parse, e.g. ['Vize', '(TL)']",
+    "column 'Final': 2 values did not parse, e.g. ['Final', '(TL)']",
+    "column name 'Öğrenci' is not in header_row (found 'ABC A.Ş. — Sınav Sonuçları')",
+    "column name 'Tarihi' is not in header_row (found '')",
+    "column name 'Vize' is not in header_row (found '')",
+    "column name 'Final' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "dev_13_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 12.13,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_14_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 19,
+   "gold_rows": 19,
+   "sec": 16.26,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_15_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 11,
+   "gold_rows": 11,
+   "sec": 13.04,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_16_ogrenci": {
+   "cell_acc": 0.011363636363636364,
+   "names_ok": true,
+   "exact": false,
+   "rows": 23,
+   "gold_rows": 22,
+   "sec": 22.14,
+   "problems": [
+    "column 'Sınav Tarihi': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Vize': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Final': 1 values did not parse, e.g. ['(TL)']"
+   ],
+   "llm_calls": 2
+  },
+  "dev_17_yillik": {
+   "cell_acc": 0.028985507246376812,
+   "names_ok": false,
+   "exact": false,
+   "rows": 28,
+   "gold_rows": 23,
+   "sec": 28.74,
+   "problems": [
+    "columns has 4 entries but first_col..last_col spans 3",
+    "column 'Rapor tarihi': 25 values did not parse, e.g. ['Bilgiler', '2025', '(TL)']",
+    "column '2025': 1 values did not parse, e.g. ['(TL)']",
+    "column name 'Rapor tarihi' is not in header_row (found '')",
+    "column name '2025' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "dev_18_personel": {
+   "cell_acc": 1.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 8,
+   "gold_rows": 8,
+   "sec": 10.69,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_19_personel": {
+   "cell_acc": 0.016666666666666666,
+   "names_ok": true,
+   "exact": false,
+   "rows": 16,
+   "gold_rows": 15,
+   "sec": 22.78,
+   "problems": [
+    "column 'İşe Giriş': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Brüt Maaş': 1 values did not parse, e.g. ['(TL)']"
+   ],
+   "llm_calls": 2
+  }
+ }
+}

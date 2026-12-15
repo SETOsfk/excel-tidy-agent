@@ -1,0 +1,362 @@
+{
+ "dev_00_personel": {
+  "style": {
+   "date": "long",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": false,
+   "offset": false,
+   "total": true,
+   "footnote": false,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": false,
+   "missing": false
+  }
+ },
+ "dev_01_personel": {
+  "style": {
+   "date": "dotted",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": false,
+   "offset": true,
+   "total": true,
+   "footnote": true,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": true,
+   "missing": true
+  }
+ },
+ "dev_02_ogrenci": {
+  "style": {
+   "date": "long",
+   "num": "tr"
+  },
+  "mess": {
+   "title": false,
+   "blank_after_title": true,
+   "group_header": false,
+   "offset": true,
+   "total": true,
+   "footnote": true,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": true,
+   "missing": false
+  }
+ },
+ "dev_03_ogrenci": {
+  "style": {
+   "date": "long",
+   "num": "tr"
+  },
+  "mess": {
+   "title": false,
+   "blank_after_title": true,
+   "group_header": false,
+   "offset": true,
+   "total": true,
+   "footnote": true,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": false,
+   "missing": true
+  }
+ },
+ "dev_04_butce": {
+  "style": {
+   "date": "excel",
+   "num": "excel"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": false,
+   "group_header": false,
+   "offset": true,
+   "total": true,
+   "footnote": true,
+   "mid_blank": true,
+   "units_row": false,
+   "split_header": true,
+   "missing": false
+  }
+ },
+ "dev_05_satis": {
+  "style": {
+   "date": "long",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": false,
+   "group_header": true,
+   "offset": false,
+   "total": true,
+   "footnote": false,
+   "mid_blank": true,
+   "units_row": true,
+   "split_header": false,
+   "missing": true
+  }
+ },
+ "dev_06_butce": {
+  "style": {
+   "date": "dotted",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": true,
+   "offset": true,
+   "total": true,
+   "footnote": false,
+   "mid_blank": true,
+   "units_row": true,
+   "split_header": false,
+   "missing": false
+  }
+ },
+ "dev_07_satis": {
+  "style": {
+   "date": "excel",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": false,
+   "offset": false,
+   "total": false,
+   "footnote": true,
+   "mid_blank": true,
+   "units_row": false,
+   "split_header": false,
+   "missing": false
+  }
+ },
+ "dev_08_butce": {
+  "style": {
+   "date": "dotted",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": false,
+   "group_header": false,
+   "offset": false,
+   "total": true,
+   "footnote": true,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": false,
+   "missing": true
+  }
+ },
+ "dev_09_yillik": {
+  "style": {
+   "date": "long",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": true,
+   "offset": true,
+   "total": false,
+   "footnote": false,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": true,
+   "missing": true
+  }
+ },
+ "dev_10_personel": {
+  "style": {
+   "date": "long",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": false,
+   "group_header": true,
+   "offset": false,
+   "total": true,
+   "footnote": false,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": false,
+   "missing": false
+  }
+ },
+ "dev_11_personel": {
+  "style": {
+   "date": "long",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": true,
+   "offset": false,
+   "total": true,
+   "footnote": true,
+   "mid_blank": true,
+   "units_row": true,
+   "split_header": false,
+   "missing": true
+  }
+ },
+ "dev_12_ogrenci": {
+  "style": {
+   "date": "long",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": false,
+   "offset": true,
+   "total": false,
+   "footnote": true,
+   "mid_blank": false,
+   "units_row": true,
+   "split_header": true,
+   "missing": false
+  }
+ },
+ "dev_13_yillik": {
+  "style": {
+   "date": "dotted",
+   "num": "excel"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": false,
+   "group_header": false,
+   "offset": false,
+   "total": false,
+   "footnote": true,
+   "mid_blank": true,
+   "units_row": false,
+   "split_header": false,
+   "missing": false
+  }
+ },
+ "dev_14_satis": {
+  "style": {
+   "date": "excel",
+   "num": "tr"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": false,
+   "group_header": true,
+   "offset": false,
+   "total": false,
+   "footnote": false,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": false,
+   "missing": false
+  }
+ },
+ "dev_15_satis": {
+  "style": {
+   "date": "long",
+   "num": "excel"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": false,
+   "offset": false,
+   "total": true,
+   "footnote": true,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": false,
+   "missing": false
+  }
+ },
+ "dev_16_ogrenci": {
+  "style": {
+   "date": "excel",
+   "num": "tr"
+  },
+  "mess": {
+   "title": false,
+   "blank_after_title": true,
+   "group_header": true,
+   "offset": false,
+   "total": false,
+   "footnote": true,
+   "mid_blank": false,
+   "units_row": true,
+   "split_header": false,
+   "missing": true
+  }
+ },
+ "dev_17_yillik": {
+  "style": {
+   "date": "long",
+   "num": "excel"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": true,
+   "offset": false,
+   "total": false,
+   "footnote": true,
+   "mid_blank": true,
+   "units_row": true,
+   "split_header": true,
+   "missing": true
+  }
+ },
+ "dev_18_personel": {
+  "style": {
+   "date": "dotted",
+   "num": "excel"
+  },
+  "mess": {
+   "title": false,
+   "blank_after_title": false,
+   "group_header": false,
+   "offset": false,
+   "total": true,
+   "footnote": false,
+   "mid_blank": false,
+   "units_row": false,
+   "split_header": true,
+   "missing": false
+  }
+ },
+ "dev_19_personel": {
+  "style": {
+   "date": "long",
+   "num": "excel"
+  },
+  "mess": {
+   "title": true,
+   "blank_after_title": true,
+   "group_header": true,
+   "offset": true,
+   "total": false,
+   "footnote": false,
+   "mid_blank": true,
+   "units_row": true,
+   "split_header": false,
+   "missing": true
+  }
+ }
+}

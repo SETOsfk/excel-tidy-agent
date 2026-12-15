@@ -1,0 +1,490 @@
+{
+ "summary": {
+  "files": 30,
+  "exact": 2,
+  "mean_cell_acc": 0.1227,
+  "mean_sec": 34.55
+ },
+ "files": {
+  "holdout_00_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 8,
+   "gold_rows": 8,
+   "sec": 10.12,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "holdout_01_yillik": {
+   "cell_acc": 0.10606060606060606,
+   "names_ok": false,
+   "exact": false,
+   "rows": 23,
+   "gold_rows": 22,
+   "sec": 134.36,
+   "problems": [
+    "columns has 65 entries but first_col..last_col spans 3",
+    "column name '' is not in header_row (found '')",
+    "column name 'Gider' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_02_yillik": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 24,
+   "gold_rows": 22,
+   "sec": 21.74,
+   "problems": [
+    "columns has 8 entries but first_col..last_col spans 2",
+    "column name 'Gider Kalemi' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_03_satis": {
+   "cell_acc": 0.04,
+   "names_ok": false,
+   "exact": false,
+   "rows": 26,
+   "gold_rows": 25,
+   "sec": 18.6,
+   "problems": [
+    "column 'Tarih': 1 values did not parse, e.g. ['Tarih']",
+    "column 'Adet': 1 values did not parse, e.g. ['Adet']",
+    "column 'Tutar': 1 values did not parse, e.g. ['Tutar']",
+    "column 'İndirim': 1 values did not parse, e.g. ['İndirim']",
+    "column name 'Tarih' is not in header_row (found '')",
+    "column name 'Adet' is not in header_row (found '')",
+    "column name 'Tutar' is not in header_row (found '')",
+    "column name 'İndirim' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_04_butce": {
+   "cell_acc": 0.05357142857142857,
+   "names_ok": false,
+   "exact": false,
+   "rows": 16,
+   "gold_rows": 14,
+   "sec": 24.71,
+   "problems": [
+    "columns has 6 entries but first_col..last_col spans 4",
+    "column 'Rapor tarihi: ': 15 values did not parse, e.g. ['Planlanan', '833.703,70 TL', '669.591,12 ₺']",
+    "column 'Planlanan': 1 values did not parse, e.g. ['Sapma']",
+    "column name 'Rapor tarihi: ' is not in header_row (found '')",
+    "column name 'Kalem' is not in header_row (found '')",
+    "column name 'Planlanan' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_05_personel": {
+   "cell_acc": 0.0625,
+   "names_ok": false,
+   "exact": false,
+   "rows": 9,
+   "gold_rows": 8,
+   "sec": 24.63,
+   "problems": [
+    "columns has 5 entries but first_col..last_col spans 4",
+    "column 'Brüt Maaş': 1 values did not parse, e.g. ['Brüt Maaş']",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')",
+    "column name 'Brüt Maaş' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_06_ogrenci": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 24,
+   "gold_rows": 22,
+   "sec": 20.63,
+   "problems": [
+    "columns has 5 entries but first_col..last_col spans 4",
+    "column name '' is not in header_row (found '')",
+    "column name 'Bilgiler' is not in header_row (found '')",
+    "column name 'Vize' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_07_satis": {
+   "cell_acc": 0.04,
+   "names_ok": false,
+   "exact": false,
+   "rows": 23,
+   "gold_rows": 20,
+   "sec": 26.81,
+   "problems": [
+    "columns has 6 entries but first_col..last_col spans 5",
+    "column 'Rapor tarihi': 2 values did not parse, e.g. ['Tarih', '(gg.aa.yyyy)']",
+    "column 'Tarih': 21 values did not parse, e.g. ['Adet', '(TL)', '1.945']",
+    "column 'Adet': 2 values did not parse, e.g. ['Tutar', '(TL)']",
+    "column 'Tutar': 2 values did not parse, e.g. ['İndirim', '(%)']",
+    "column name 'Rapor tarihi' is not in header_row (found '')",
+    "column name 'Tarih' is not in header_row (found '')",
+    "column name 'Adet' is not in header_row (found '')",
+    "column name 'Tutar' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_08_butce": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 21,
+   "gold_rows": 19,
+   "sec": 25.63,
+   "problems": [
+    "columns has 5 entries but first_col..last_col spans 4",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_09_satis": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 17,
+   "gold_rows": 15,
+   "sec": 19.05,
+   "problems": [
+    "columns has 7 entries but first_col..last_col spans 4",
+    "column 'Rapor tarihi': 16 values did not parse, e.g. ['Adet', '1.496', '586']",
+    "column 'Tarih': 16 values did not parse, e.g. ['İndirim', '%3,7', '%26,4']",
+    "column name 'Bölgesel Satış Raporu' is not in header_row (found '')",
+    "column name 'Rapor tarihi' is not in header_row (found '')",
+    "column name 'Bölge' is not in header_row (found '')",
+    "column name 'Tarih' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_10_satis": {
+   "cell_acc": 0.0375,
+   "names_ok": false,
+   "exact": false,
+   "rows": 17,
+   "gold_rows": 16,
+   "sec": 16.05,
+   "problems": [
+    "column '': 4 values did not parse, e.g. ['Tarih', 'Adet', 'Tutar']",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_11_personel": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 20,
+   "gold_rows": 17,
+   "sec": 22.57,
+   "problems": [
+    "columns has 6 entries but first_col..last_col spans 4",
+    "column '': 18 values did not parse, e.g. ['Birim', 'Bilgi İşlem', 'Bilgi İşlem']",
+    "column name '' is not in header_row (found '')",
+    "column name 'Sicil No' is not in header_row (found '')",
+    "column name 'Birim' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_12_ogrenci": {
+   "cell_acc": 0.015625,
+   "names_ok": false,
+   "exact": false,
+   "rows": 18,
+   "gold_rows": 16,
+   "sec": 16.8,
+   "problems": [
+    "columns has 5 entries but first_col..last_col spans 4",
+    "column 'Vize': 1 values did not parse, e.g. ['Final']",
+    "column name '' is not in header_row (found '')",
+    "column name 'Bilgiler' is not in header_row (found '')",
+    "column name 'Vize' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_13_satis": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 26,
+   "gold_rows": 23,
+   "sec": 16.42,
+   "problems": [
+    "columns has 6 entries but first_col..last_col spans 4",
+    "column '': 28 values did not parse, e.g. ['Tutar', 'İndirim', '(TL)']",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_14_ogrenci": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 13,
+   "gold_rows": 11,
+   "sec": 17.35,
+   "problems": [
+    "column 'C2': 1 values did not parse, e.g. ['Sınav Tarihi']",
+    "column 'C3': 1 values did not parse, e.g. ['Vize']",
+    "column 'C4': 1 values did not parse, e.g. ['Final']",
+    "column name 'C1' is not in header_row (found 'ABC A.Ş. — Sınav Sonuçları')",
+    "column name 'C2' is not in header_row (found '')",
+    "column name 'C3' is not in header_row (found '')",
+    "column name 'C4' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_15_personel": {
+   "cell_acc": 0.07352941176470588,
+   "names_ok": false,
+   "exact": false,
+   "rows": 19,
+   "gold_rows": 17,
+   "sec": 16.61,
+   "problems": [
+    "columns has 6 entries but first_col..last_col spans 4",
+    "column name 'Personel Listesi' is not in header_row (found 'ABC A.Ş. — Personel Listesi')",
+    "column name 'Bilgiler' is not in header_row (found '')",
+    "column name 'Sicil No' is not in header_row (found '')",
+    "column name 'Birim' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_16_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 7,
+   "gold_rows": 7,
+   "sec": 12.94,
+   "problems": [],
+   "llm_calls": 2
+  },
+  "holdout_17_butce": {
+   "cell_acc": 0.020833333333333332,
+   "names_ok": false,
+   "exact": false,
+   "rows": 14,
+   "gold_rows": 12,
+   "sec": 16.08,
+   "problems": [
+    "column 'Planlanan': 2 values did not parse, e.g. ['Planlanan', '(TL)']",
+    "column 'Gerçekleşen': 2 values did not parse, e.g. ['Gerçekleşen', '(TL)']",
+    "column 'Sapma': 2 values did not parse, e.g. ['Sapma', '(%)']",
+    "column name 'Bilgiler' is not in header_row (found '')",
+    "column name 'Planlanan' is not in header_row (found 'Bilgiler')",
+    "column name 'Gerçekleşen' is not in header_row (found '')",
+    "column name 'Sapma' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_18_satis": {
+   "cell_acc": 0.03636363636363636,
+   "names_ok": false,
+   "exact": false,
+   "rows": 25,
+   "gold_rows": 22,
+   "sec": 14.4,
+   "problems": [
+    "column '(gg.aa.yyyy)': 2 values did not parse, e.g. ['Tarih', '(gg.aa.yyyy)']",
+    "column '(TL)': 4 values did not parse, e.g. ['Adet', 'Tutar', '(TL)']",
+    "column '(%)': 2 values did not parse, e.g. ['İndirim', '(%)']",
+    "column name '(gg.aa.yyyy)' is not in header_row (found '')",
+    "column name '(TL)' is not in header_row (found '')",
+    "column name '(TL)' is not in header_row (found '')",
+    "column name '(%)' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_19_yillik": {
+   "cell_acc": 0.047619047619047616,
+   "names_ok": false,
+   "exact": false,
+   "rows": 8,
+   "gold_rows": 7,
+   "sec": 14.88,
+   "problems": [
+    "column name 'C1' is not in header_row (found '')",
+    "column name 'C2' is not in header_row (found '')",
+    "column name 'C3' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_20_satis": {
+   "cell_acc": 0.03333333333333333,
+   "names_ok": false,
+   "exact": false,
+   "rows": 19,
+   "gold_rows": 18,
+   "sec": 16.73,
+   "problems": [
+    "columns has 6 entries but first_col..last_col spans 5",
+    "column 'Tarih': 18 values did not parse, e.g. ['Adet', '(TL)', '1.268']",
+    "column 'Adet': 2 values did not parse, e.g. ['Tutar', '(TL)']",
+    "column 'Tutar': 2 values did not parse, e.g. ['İndirim', '(%)']",
+    "column name 'Ölöl' is not in header_row (found '')",
+    "column name 'Tarih' is not in header_row (found '')",
+    "column name 'Adet' is not in header_row (found '')",
+    "column name 'Tutar' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_21_satis": {
+   "cell_acc": 0.03529411764705882,
+   "names_ok": false,
+   "exact": false,
+   "rows": 19,
+   "gold_rows": 17,
+   "sec": 15.23,
+   "problems": [
+    "column 'Tarih': 1 values did not parse, e.g. ['Tarih']",
+    "column 'Adet': 1 values did not parse, e.g. ['Adet']",
+    "column 'Tutar': 1 values did not parse, e.g. ['Tutar']",
+    "column 'İndirim': 1 values did not parse, e.g. ['İndirim']",
+    "column name 'Tarih' is not in header_row (found '')",
+    "column name 'Adet' is not in header_row (found '')",
+    "column name 'Tutar' is not in header_row (found '')",
+    "column name 'İndirim' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_22_butce": {
+   "cell_acc": 0.7105263157894737,
+   "names_ok": true,
+   "exact": false,
+   "rows": 18,
+   "gold_rows": 19,
+   "sec": 23.55,
+   "problems": [
+    "columns has 10 entries but first_col..last_col spans 4",
+    "column 'Kalem': 18 values did not parse, e.g. ['Yazılım', 'Eğitim', 'Kira']"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_23_yillik": {
+   "cell_acc": 0.047619047619047616,
+   "names_ok": false,
+   "exact": false,
+   "rows": 16,
+   "gold_rows": 14,
+   "sec": 33.23,
+   "problems": [
+    "columns has 6 entries but first_col..last_col spans 3",
+    "column name 'Enerji' is not in header_row (found '')",
+    "column name 'Kira' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_24_personel": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 13,
+   "gold_rows": 10,
+   "sec": 24.0,
+   "problems": [
+    "columns has 6 entries but first_col..last_col spans 4",
+    "column 'Rapor tarihi': 11 values did not parse, e.g. ['Birim', 'Satın Alma', 'Muhasebe']",
+    "column name 'Personel Listesi' is not in header_row (found 'ABC A.Ş. — Personel Listesi')",
+    "column name 'Rapor tarihi' is not in header_row (found '')",
+    "column name 'Sicil No' is not in header_row (found '')",
+    "column name 'Birim' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_25_personel": {
+   "cell_acc": 0.09375,
+   "names_ok": false,
+   "exact": false,
+   "rows": 25,
+   "gold_rows": 24,
+   "sec": 21.29,
+   "problems": [
+    "columns has 5 entries but first_col..last_col spans 4",
+    "column 'İşe Giriş': 25 values did not parse, e.g. ['Brüt Maaş', '123366.7', '53459.45']",
+    "column name '' is not in header_row (found '')",
+    "column name '' is not in header_row (found '')",
+    "column name 'İşe Giriş' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_26_personel": {
+   "cell_acc": 0.025,
+   "names_ok": true,
+   "exact": false,
+   "rows": 11,
+   "gold_rows": 10,
+   "sec": 25.76,
+   "problems": [
+    "column 'Sicil No': 1 values did not parse, e.g. ['Sicil No']",
+    "column 'İşe Giriş': 1 values did not parse, e.g. ['İşe Giriş']",
+    "column 'Brüt Maaş': 1 values did not parse, e.g. ['Brüt Maaş']",
+    "column name 'Sicil No' is not in header_row (found 'ABC A.Ş. — Personel Listesi')",
+    "column name 'Birim' is not in header_row (found '')",
+    "column name 'İşe Giriş' is not in header_row (found '')",
+    "column name 'Brüt Maaş' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_27_ogrenci": {
+   "cell_acc": 0.07142857142857142,
+   "names_ok": false,
+   "exact": false,
+   "rows": 18,
+   "gold_rows": 14,
+   "sec": 25.84,
+   "problems": [
+    "columns has 7 entries but first_col..last_col spans 4",
+    "column name 'Bilgiler' is not in header_row (found '')",
+    "column name 'Sınav' is not in header_row (found '')",
+    "column name 'Öğrenci' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_28_yillik": {
+   "cell_acc": 0.13043478260869565,
+   "names_ok": false,
+   "exact": false,
+   "rows": 25,
+   "gold_rows": 23,
+   "sec": 147.05,
+   "problems": [
+    "columns has 67 entries but first_col..last_col spans 3",
+    "column '2025': 1 values did not parse, e.g. ['(TL)']",
+    "column name '' is not in header_row (found '')",
+    "column name 'Gider Kalemi' is not in header_row (found '')",
+    "column name '2025' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "holdout_29_personel": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 23,
+   "gold_rows": 20,
+   "sec": 213.38,
+   "problems": [
+    "columns has 92 entries but first_col..last_col spans 4",
+    "column 'Rapor tarihi': 21 values did not parse, e.g. ['Birim', 'Muhasebe', 'Satın Alma']",
+    "column name 'Personel Listesi' is not in header_row (found 'ABC A.Ş. — Personel Listesi')",
+    "column name 'Rapor tarihi' is not in header_row (found '')",
+    "column name 'Sicil' is not in header_row (found '')",
+    "column name 'İşe' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  }
+ }
+}

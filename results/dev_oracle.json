@@ -1,0 +1,190 @@
+{
+ "summary": {
+  "files": 20,
+  "exact": 20,
+  "mean_cell_acc": 1.0,
+  "mean_sec": 0.0
+ },
+ "files": {
+  "dev_00_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 24,
+   "gold_rows": 24,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_01_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 23,
+   "gold_rows": 23,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_02_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 13,
+   "gold_rows": 13,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_03_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 16,
+   "gold_rows": 16,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_04_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 15,
+   "gold_rows": 15,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_05_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 12,
+   "gold_rows": 12,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_06_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 14,
+   "gold_rows": 14,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_07_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 21,
+   "gold_rows": 21,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_08_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 19,
+   "gold_rows": 19,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_09_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 8,
+   "gold_rows": 8,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_10_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_11_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 13,
+   "gold_rows": 13,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_12_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_13_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_14_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 19,
+   "gold_rows": 19,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_15_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 11,
+   "gold_rows": 11,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_16_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_17_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 23,
+   "gold_rows": 23,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_18_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 8,
+   "gold_rows": 8,
+   "sec": 0.0,
+   "problems": []
+  },
+  "dev_19_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 15,
+   "gold_rows": 15,
+   "sec": 0.0,
+   "problems": []
+  }
+ }
+}

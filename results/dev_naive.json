@@ -1,0 +1,170 @@
+{
+ "summary": {
+  "files": 20,
+  "exact": 0,
+  "mean_cell_acc": 0.0209,
+  "mean_sec": 0.0
+ },
+ "files": {
+  "dev_00_personel": {
+   "cell_acc": 0.052083333333333336,
+   "names_ok": false,
+   "exact": false,
+   "rows": 27,
+   "gold_rows": 24,
+   "sec": 0.01
+  },
+  "dev_01_personel": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 29,
+   "gold_rows": 23,
+   "sec": 0.0
+  },
+  "dev_02_ogrenci": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 18,
+   "gold_rows": 13,
+   "sec": 0.0
+  },
+  "dev_03_ogrenci": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 20,
+   "gold_rows": 16,
+   "sec": 0.0
+  },
+  "dev_04_butce": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 20,
+   "gold_rows": 15,
+   "sec": 0.0
+  },
+  "dev_05_satis": {
+   "cell_acc": 0.03333333333333333,
+   "names_ok": false,
+   "exact": false,
+   "rows": 17,
+   "gold_rows": 12,
+   "sec": 0.0
+  },
+  "dev_06_butce": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 21,
+   "gold_rows": 14,
+   "sec": 0.0
+  },
+  "dev_07_satis": {
+   "cell_acc": 0.009523809523809525,
+   "names_ok": false,
+   "exact": false,
+   "rows": 26,
+   "gold_rows": 21,
+   "sec": 0.0
+  },
+  "dev_08_butce": {
+   "cell_acc": 0.07894736842105263,
+   "names_ok": false,
+   "exact": false,
+   "rows": 23,
+   "gold_rows": 19,
+   "sec": 0.0
+  },
+  "dev_09_yillik": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 13,
+   "gold_rows": 8,
+   "sec": 0.0
+  },
+  "dev_10_personel": {
+   "cell_acc": 0.056818181818181816,
+   "names_ok": false,
+   "exact": false,
+   "rows": 25,
+   "gold_rows": 22,
+   "sec": 0.0
+  },
+  "dev_11_personel": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 22,
+   "gold_rows": 13,
+   "sec": 0.0
+  },
+  "dev_12_ogrenci": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 28,
+   "gold_rows": 22,
+   "sec": 0.0
+  },
+  "dev_13_yillik": {
+   "cell_acc": 0.045454545454545456,
+   "names_ok": false,
+   "exact": false,
+   "rows": 26,
+   "gold_rows": 22,
+   "sec": 0.0
+  },
+  "dev_14_satis": {
+   "cell_acc": 0.031578947368421054,
+   "names_ok": false,
+   "exact": false,
+   "rows": 22,
+   "gold_rows": 19,
+   "sec": 0.0
+  },
+  "dev_15_satis": {
+   "cell_acc": 0.01818181818181818,
+   "names_ok": false,
+   "exact": false,
+   "rows": 17,
+   "gold_rows": 11,
+   "sec": 0.0
+  },
+  "dev_16_ogrenci": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 27,
+   "gold_rows": 22,
+   "sec": 0.0
+  },
+  "dev_17_yillik": {
+   "cell_acc": 0.028985507246376812,
+   "names_ok": false,
+   "exact": false,
+   "rows": 32,
+   "gold_rows": 23,
+   "sec": 0.0
+  },
+  "dev_18_personel": {
+   "cell_acc": 0.0625,
+   "names_ok": false,
+   "exact": false,
+   "rows": 10,
+   "gold_rows": 8,
+   "sec": 0.0
+  },
+  "dev_19_personel": {
+   "cell_acc": 0.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 20,
+   "gold_rows": 15,
+   "sec": 0.0
+  }
+ }
+}

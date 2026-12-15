@@ -1,0 +1,222 @@
+{
+ "summary": {
+  "files": 20,
+  "exact": 11,
+  "mean_cell_acc": 0.8516,
+  "mean_sec": 24.5
+ },
+ "files": {
+  "dev_00_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 24,
+   "gold_rows": 24,
+   "sec": 19.42,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_01_personel": {
+   "cell_acc": 0.10869565217391304,
+   "names_ok": false,
+   "exact": false,
+   "rows": 24,
+   "gold_rows": 23,
+   "sec": 35.23,
+   "problems": [
+    "column 'İşe Giriş': 1 values did not parse, e.g. ['Giriş']",
+    "column 'Brüt': 1 values did not parse, e.g. ['Maaş']",
+    "column name 'Birim' is not in header_row (found '')"
+   ],
+   "llm_calls": 2
+  },
+  "dev_02_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 13,
+   "gold_rows": 13,
+   "sec": 24.01,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_03_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 16,
+   "gold_rows": 16,
+   "sec": 18.21,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_04_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 15,
+   "gold_rows": 15,
+   "sec": 16.52,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_05_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 12,
+   "gold_rows": 12,
+   "sec": 18.78,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_06_butce": {
+   "cell_acc": 0.05357142857142857,
+   "names_ok": true,
+   "exact": false,
+   "rows": 15,
+   "gold_rows": 14,
+   "sec": 34.04,
+   "problems": [
+    "column 'Planlanan': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Gerçekleşen': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Sapma': 1 values did not parse, e.g. ['(%)']"
+   ],
+   "llm_calls": 2
+  },
+  "dev_07_satis": {
+   "cell_acc": 0.9047619047619048,
+   "names_ok": true,
+   "exact": false,
+   "rows": 19,
+   "gold_rows": 21,
+   "sec": 21.98,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_08_butce": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 19,
+   "gold_rows": 19,
+   "sec": 20.87,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_09_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 8,
+   "gold_rows": 8,
+   "sec": 45.97,
+   "problems": [],
+   "llm_calls": 2
+  },
+  "dev_10_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 21.59,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_11_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 13,
+   "gold_rows": 13,
+   "sec": 22.14,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_12_ogrenci": {
+   "cell_acc": 0.011363636363636364,
+   "names_ok": false,
+   "exact": false,
+   "rows": 23,
+   "gold_rows": 22,
+   "sec": 44.93,
+   "problems": [
+    "column 'Tarihi': 1 values did not parse, e.g. ['(gg.aa.yyyy)']",
+    "column 'Vize': 1 values did not parse, e.g. ['(TL)']",
+    "column 'Final': 1 values did not parse, e.g. ['(TL)']"
+   ],
+   "llm_calls": 2
+  },
+  "dev_13_yillik": {
+   "cell_acc": 0.9545454545454546,
+   "names_ok": true,
+   "exact": false,
+   "rows": 21,
+   "gold_rows": 22,
+   "sec": 21.34,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_14_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 19,
+   "gold_rows": 19,
+   "sec": 23.4,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_15_satis": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 11,
+   "gold_rows": 11,
+   "sec": 19.83,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_16_ogrenci": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 22,
+   "gold_rows": 22,
+   "sec": 17.52,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_17_yillik": {
+   "cell_acc": 1.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 23,
+   "gold_rows": 23,
+   "sec": 30.24,
+   "problems": [],
+   "llm_calls": 2
+  },
+  "dev_18_personel": {
+   "cell_acc": 1.0,
+   "names_ok": false,
+   "exact": false,
+   "rows": 8,
+   "gold_rows": 8,
+   "sec": 18.3,
+   "problems": [],
+   "llm_calls": 1
+  },
+  "dev_19_personel": {
+   "cell_acc": 1.0,
+   "names_ok": true,
+   "exact": true,
+   "rows": 15,
+   "gold_rows": 15,
+   "sec": 15.76,
+   "problems": [],
+   "llm_calls": 1
+  }
+ }
+}
