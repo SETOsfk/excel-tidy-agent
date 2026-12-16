@@ -2,6 +2,8 @@
 
 A small local LLM (via [Ollama](https://ollama.com)) reads a messy Turkish Excel sheet and writes a **cleaning plan**; plain Python applies the plan and checks it. The model never edits the data itself, and nothing leaves the machine.
 
+**Who it is for:** anyone who receives Turkish Excel reports with title lines, split headers, `(TL)` rows and `1.234,56 TL` numbers, and needs a clean table without sending the file to the cloud.
+
 > Why local: company spreadsheets (payroll, budgets, customer lists) often cannot be sent to a cloud API under KVKK/GDPR rules.
 
 ## Results (frozen hold-out, 30 files)
@@ -19,6 +21,8 @@ A small local LLM (via [Ollama](https://ollama.com)) reads a messy Turkish Excel
 | llama3.2:3b, no retry | 1 | 0.113 | 17.7 |
 | llama3.2:3b, with retry | 2 | 0.123 | 34.5 |
 | Oracle (plan from answer key) | 30 | 1.000 | 0.0 |
+
+![Files cleaned exactly right on the hold-out set](docs/holdout.png)
 
 - **Rule baseline:** header = first all-text row with the most cells; table ends at the last half-full row; types guessed by trying the parsers.
 - **Oracle:** the plan built from the answer key. It scores 30/30, so every miss below comes from the plan, not from the parsers.
